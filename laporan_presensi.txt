@@ -1,0 +1,10 @@
+=== LAPORAN REKAP PRESENSI MAHASISWA ===
+Ambang batas kehadiran: 75.0%
+
+Daftar Seluruh Mahasiswa:
+- 26083000013 | Valentino Rafly | 14/16 | 87.5% | Memenuhi (>=75%)
+- 26083000017 | Adhika Zaki Juneza | 12/16 | 75.0% | Memenuhi (>=75%)
+- 26083000021 | Emirensiana Erni Saputri | 10/16 | 62.5% | Kurang (<75%)
+
+Mahasiswa Kehadiran di Bawah 75%:
+- 26083000021 | Emirensiana Erni Saputri (62.5%)
